@@ -19,8 +19,8 @@ pnpm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Tests / coverage
-coverage/
+# Test coverage reports (root only — do not use `coverage/` or it ignores src/coverage/)
+/coverage/
 .nyc_output/
 
 # OS
